@@ -20,7 +20,13 @@ project at Neue Fische.
 
 **Tech:** Next.js, React, Firebase Auth and Firestore, styled-components, React Hook Form
 
-[Screenshot]  ·  [Code](https://github.com/RonnySteady/dogpass)
+<img width="235" height="416" alt="IMG_4005" src="https://github.com/user-attachments/assets/7d538d2c-ecfe-4e2b-8d58-bcfc34350517" />
+<img width="235" height="416" alt="IMG_4006" src="https://github.com/user-attachments/assets/2c56817a-0dcb-40c7-b954-c097c78ea374" />
+<img width="235" height="416" alt="IMG_4007" src="https://github.com/user-attachments/assets/aa01c466-8ccf-40e7-b8e4-e40124a4230d" />
+<img width="235" height="416" alt="IMG_4008" src="https://github.com/user-attachments/assets/e693278e-4285-4886-8477-bd530caa26cd" />
+
+
+[Code](https://github.com/RonnySteady/dogpass)
 
 ### Anlage KAP
 A mobile-friendly web app that guides users through the questionnaire for capital
