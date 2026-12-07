@@ -34,7 +34,9 @@ income in the German tax return (Anlage KAP). Not tax advice.
 
 **Tech:** HTML, CSS, JavaScript (single-file app)
 
-[Screenshot]  ·  [Live demo](LINK)  ·  [Code](https://github.com/RonnySteady/Anlage-KAP-public)
+<img width="525" height="722" alt="Bildschirmfoto 2026-12-07 um 13 25 25" src="https://github.com/user-attachments/assets/fdd75d30-29c0-48df-842f-781b0ae81c7b" />
+
+[Live demo](LINK)  ·  [Code](https://github.com/RonnySteady/Anlage-KAP-public)
 
 ---
 
